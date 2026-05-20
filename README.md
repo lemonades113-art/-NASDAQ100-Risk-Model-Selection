@@ -1,7 +1,7 @@
 # Model Selection for NASDAQ-100 Daily Risk Management
 ## MLP, Price-Only LSTM, and News-Sentiment LSTM — A Controlled Business Evaluation of FinBERT-LSTM
 
-**Authors:** Wu Ke (225020271), Tan Jing (225020256), Chen Yan (225020307), Li Qian (225020350), Chen Jinshuo (225020305)
+*
 
 ---
 
